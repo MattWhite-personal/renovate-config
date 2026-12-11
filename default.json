@@ -96,6 +96,24 @@
       "dependencyDashboardApproval": true
     },
     {
+      "description": "Temporary: no Terraform/HashiCorp PR is raised, or automerged, until approved on the Dependency Dashboard (all update types incl. lockFileMaintenance)",
+      "matchManagers": ["terraform", "terraform-version"],
+      "dependencyDashboardApproval": true,
+      "automerge": false
+    },
+    {
+      "description": "Temporary: approval required for Terraform providers/modules and HashiCorp tools/actions in any manager",
+      "matchDatasources": ["terraform-provider", "terraform-module"],
+      "dependencyDashboardApproval": true,
+      "automerge": false
+    },
+    {
+      "description": "Temporary: approval required for HashiCorp tools/actions such as hashicorp/setup-terraform",
+      "matchPackageNames": ["hashicorp/**", "terraform"],
+      "dependencyDashboardApproval": true,
+      "automerge": false
+    },
+    {
       "description": "Group GitHub Actions",
       "matchManagers": ["github-actions"],
       "matchUpdateTypes": ["patch", "minor"],
