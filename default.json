@@ -166,6 +166,31 @@
       "matchDepTypes": ["engines"],
       "matchPackageNames": ["node"],
       "rangeStrategy": "bump"
+    },
+    {
+      "description": "TEMPORARY HashiCorp freeze for HCSEC-2026-64; added 2026-12-12. Remove only after HashiCorp confirms rotation is complete and the investigation is closed.",
+      "matchDatasources": ["terraform-provider"],
+      "enabled": false
+    },
+    {
+      "description": "TEMPORARY HashiCorp freeze for HCSEC-2026-64; added 2026-12-12. Remove only after HashiCorp confirms rotation is complete and the investigation is closed.",
+      "matchPackageNames": [
+        "terraform",
+        "hashicorp/terraform",
+        "hashicorp/setup-terraform",
+        "hashicorp/vault",
+        "hashicorp/packer",
+        "hashicorp/consul",
+        "hashicorp/nomad",
+        "hashicorp/boundary"
+      ],
+      "enabled": false
+    },
+    {
+      "description": "TEMPORARY HashiCorp freeze for HCSEC-2026-64; added 2026-12-12. Remove only after HashiCorp confirms rotation is complete and the investigation is closed.",
+      "matchManagers": ["terraform", "terragrunt"],
+      "matchUpdateTypes": ["lockFileMaintenance"],
+      "enabled": false
     }
   ]
 }
